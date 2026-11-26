@@ -2,7 +2,7 @@
 //tells the compiler to include information about the standard input/output library
 #include <stdlib.h> //for EXIT_SUCCESS
 
-int main(int argc, char **argv)
+int main(void)
 {
     printf("hello, world\n");//main calls library function printf to print this sequence of chars;
     return EXIT_SUCCESS; //return 0
