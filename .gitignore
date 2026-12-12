@@ -1,6 +1,5 @@
 # Игнорировать конкретные папки
 1_10_External_Vars/
-1_6_Arrays/
 1_7_Functions/
 1_9_Character_Arrays/
 New Folder/
@@ -22,3 +21,6 @@ New Folder/
 **/replace_visible
 **/words_count
 **/one_word_pl
+**/arrays
+**/histogram
+**/frequencies
