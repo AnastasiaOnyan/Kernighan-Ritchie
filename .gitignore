@@ -1,6 +1,5 @@
 # Игнорировать конкретные папки
 1_10_External_Vars/
-1_7_Functions/
 1_9_Character_Arrays/
 New Folder/
 
@@ -24,3 +23,5 @@ New Folder/
 **/arrays
 **/histogram
 **/frequencies
+**/power
+**/temp_conversion
